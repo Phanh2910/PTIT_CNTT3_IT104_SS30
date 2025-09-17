@@ -61,33 +61,6 @@ export const Task = ({ task, deleteTask, checkTask, tasks,fixTasks }: Prop) => {
           }>
           {task.title}
         </span>
-      </div>
-      <div style={{ display: "flex", gap: "3px" }}>
-        <button onClick={showModal}>✏️</button>
-        <Popconfirm
-          title="Delete the task"
-          description="Are you sure about that???"
-          onConfirm={confirm}
-          onCancel={cancel}
-          okText="Yes"
-          cancelText="No">
-          <Button>🗑️</Button>
-        </Popconfirm>
-        <Modal
-          title="Sửa tên công việc"
-          closable={{ "aria-label": "Custom Close Button" }}
-          open={isModalOpen}
-          onOk={handleOk}
-          onCancel={handleCancel}
-          width={300}>
-          <input
-            type="text"
-            placeholder="Nhập tên công việc mới"
-            value={taskName}
-            onChange={(e) => setTaskName(e.target.value)}
-          />
-        </Modal>
-      </div>
     </div>
   );
 };
